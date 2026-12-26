@@ -16,6 +16,7 @@ msgpack
 oauthlib
 packageurl-python
 packaging
+pillow
 pip-api
 pip-requirements-parser
 pip_audit
