@@ -8,6 +8,7 @@ RUN mkdir /instadram/app
 WORKDIR /instadram
 
 ADD main.py /instadram/app/
+ADD collate.py /instadram/app/
 ADD requirements.txt /instadram/
 
 RUN pip install -r requirements.txt
